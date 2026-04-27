@@ -23,7 +23,7 @@ I specialize in building scalable backend architectures and integrating machine 
 ### 📊 GitHub Activity
 <p align="left">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=distinguished&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&theme=distinguished&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu28p&layout=compact&theme=distinguished&hide_border=true" />
 </p>
 
 ---
