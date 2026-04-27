@@ -1,40 +1,32 @@
-# ⚡ Terminal.exe — Initializing Portfolio...
+# 👋 Hi, I'm [Himanshu Pandey]
+**Software Developer | AI Enthusiast | Problem Solver**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=200&section=header&text=Hello%20World&fontSize=70" width="100%" />
-</p>
+I specialize in building scalable backend architectures and integrating machine learning models into production environments. Currently, I'm bridging the gap between robust **Java ecosystems** and **intelligent AI workflows**.
 
-## 🛠 Tech Stack & Ecosystem
+---
+
+### 🛠 Tech Stack
+* **Languages:** Java, Python, SQL
+* **Frameworks:** Spring Boot, FastAPI
+* **AI/ML:** TensorFlow, Scikit-learn, LLM Orchestration
+* **Tools:** Docker, Kubernetes, AWS
+
+---
+
+### 🚀 Projects & Focus
+* 🔭 **Backend:** Designing high-concurrency systems with Spring Boot.
+* 🧠 **AI/ML:** Developing a real-time **Fraud Detection System**.
+* ⚡ **Learning:** Refining Prompt Engineering for automated workflows.
+
+---
+
+### 📊 GitHub Activity
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=distinguished&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&theme=distinguished&hide_border=true" />
 </p>
 
 ---
 
-### 🚀 Current Mission
-- 🔭 **Focusing on:** Advanced Backend Architecture with **Spring Boot**.
-- 🧠 **Exploring:** Generative AI & Prompt Engineering.
-- 🏗️ **Building:** A high-performance Fraud Detection System using ML.
-
----
-
-### 📊 System Stats
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&langs_count=7&theme=tokyonight" />
-</p>
-
----
-
-### 📬 Let's Connect
-<p align="left">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
----
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+### 📫 Connect with me
+[**LinkedIn**](https://www.linkedin.com/in/himanshu-pandey-0b2a41214/) | [**Email**](pandeyhimanshu098@gmail.com)
